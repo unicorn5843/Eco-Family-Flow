@@ -269,11 +269,11 @@
                 <p style="margin:0;font-size:18px;font-weight:500;opacity:0.9;" data-i18n="welcome.subtitle">The parenting companion you didn't know you needed</p>
             </div>
             <div class="card" style="background:transparent;border:none;text-align:center;margin-bottom:20px;">
-                <p style="font-size:16px;line-height:1.6;" data-i18n="welcome.intro">The early years are magical—but they're also exhausting. Between feeds, nappies, appointments and endless worries, it's easy to lose track.</p>
+                <p style="font-size:16px;line-height:1.6;" data-i18n="welcome.intro">The early years are magical—but they're also exhausting. Between feeds, nappies, plans and endless worries, it's easy to lose track.</p>
                 <div style="margin-top:15px;padding:15px;background:var(--bg);border-radius:12px;border-left:4px solid var(--accent);">
                     <p style="margin:5px 0;font-size:14px;">⏰ <em>"When was the last feed? How much did they eat?"</em></p>
                     <p style="margin:5px 0;font-size:14px;">🧻 <em>"When was the last nappy change?"</em></p>
-                    <p style="margin:5px 0;font-size:14px;">📅 <em>"When is the next appointment?"</em></p>
+                    <p style="margin:5px 0;font-size:14px;">📅 <em>"When is our next family plan?"</em></p>
                     <p style="margin:5px 0;font-size:14px;">😰 <em>"Is this normal? Am I keeping up?"</em></p>
                 </div>
             </div>
@@ -282,7 +282,7 @@
                 <div style="display:flex;flex-direction:column;gap:12px;">
                     <div style="display:flex;gap:12px;align-items:flex-start;"><span style="font-size:24px;flex-shrink:0;">🤱</span><div><strong style="display:block;margin-bottom:2px;" data-i18n="welcome.point1title">Track Every Feed</strong><span style="font-size:14px;opacity:0.8;" data-i18n="welcome.point1desc">Log breastfeeding, pumping, and formula in seconds.</span></div></div>
                     <div style="display:flex;gap:12px;align-items:flex-start;"><span style="font-size:24px;flex-shrink:0;">🧻</span><div><strong style="display:block;margin-bottom:2px;" data-i18n="welcome.point2title">Track Daily Routines</strong><span style="font-size:14px;opacity:0.8;" data-i18n="welcome.point2desc">Track nappies, skin-to-skin and tummy time.</span></div></div>
-                    <div style="display:flex;gap:12px;align-items:flex-start;"><span style="font-size:24px;flex-shrink:0;">📅</span><div><strong style="display:block;margin-bottom:2px;" data-i18n="welcome.point3title">Keep a Family Timeline</strong><span style="font-size:14px;opacity:0.8;" data-i18n="welcome.point3desc">Save moments, notes and appointments in one place.</span></div></div>
+                    <div style="display:flex;gap:12px;align-items:flex-start;"><span style="font-size:24px;flex-shrink:0;">📅</span><div><strong style="display:block;margin-bottom:2px;" data-i18n="welcome.point3title">Keep a Family Timeline</strong><span style="font-size:14px;opacity:0.8;" data-i18n="welcome.point3desc">Save moments, notes and family plans in one place.</span></div></div>
                     <div style="display:flex;gap:12px;align-items:flex-start;"><span style="font-size:24px;flex-shrink:0;">🛒</span><div><strong style="display:block;margin-bottom:2px;" data-i18n="welcome.point4title">Save Money Where It Counts</strong><span style="font-size:14px;opacity:0.8;" data-i18n="welcome.point4desc">Compare nappy and formula prices to find the best value.</span></div></div>
                     <div style="display:flex;gap:12px;align-items:flex-start;"><span style="font-size:24px;flex-shrink:0;">📋</span><div><strong style="display:block;margin-bottom:2px;" data-i18n="welcome.point5title">Share With Your Partner</strong><span style="font-size:14px;opacity:0.8;" data-i18n="welcome.point5desc">Sync data with your partner or other caregivers in real time.</span></div></div>
                 </div>
@@ -327,10 +327,9 @@
             <div id="tab-meds"         class="nav-tile"        onclick="window.switchTab('meds')">        <span class="nav-emoji">📝</span><span class="nav-label" data-i18n="tabs.meds">Tech Notes</span></div>
             <div id="tab-trending"     class="nav-tile"        onclick="window.switchTab('trending')">    <span class="nav-emoji">📈</span><span class="nav-label" data-i18n="tabs.trending">Trending</span></div>
             <div id="tab-stash"        class="nav-tile"        onclick="window.switchTab('stash')">       <span class="nav-emoji">❄️</span><span class="nav-label" data-i18n="tabs.stash">Stash</span></div>
-            <div id="tab-appointments" class="nav-tile"        onclick="window.switchTab('appointments')"><span class="nav-emoji">📅</span><span class="nav-label" data-i18n="tabs.appointments">Appts</span></div>
+            <div id="tab-appointments" class="nav-tile"        onclick="window.switchTab('appointments')"><span class="nav-emoji">📅</span><span class="nav-label" data-i18n="tabs.appointments">Calendar</span></div>
             <div id="tab-savings"      class="nav-tile"        onclick="window.switchTab('savings')">     <span class="nav-emoji">💰</span><span class="nav-label" data-i18n="tabs.savings">Savings</span></div>
             <div id="tab-notes"        class="nav-tile wide"   onclick="window.switchTab('notes')">       <span class="nav-emoji">📋</span><span class="nav-label" data-i18n="tabs.notes">Private Notes</span></div>
-            <div id="tab-emergency"    class="nav-tile wide"   onclick="window.switchTab('emergency')">   <span class="nav-emoji">📍</span><span class="nav-label" data-i18n="tabs.emergency">Emergency</span></div>
         </section>
 
         <div id="loading-indicator" class="loading">Syncing Data…</div>
@@ -347,11 +346,11 @@
                     <tr><td>📝</td><td><strong data-i18n="guide.meds_title">Tech Notes</strong> – <span data-i18n="guide.meds_desc">Log what you did and how much (e.g. Water 10ml), with an optional countdown timer such as 4 hours.</span></td></tr>
                     <tr><td>📈</td><td><strong data-i18n="guide.trending_title">Trending</strong> – <span data-i18n="guide.trending_desc">7-day patterns, monthly charts, forecasts, and PDF report export.</span></td></tr>
                     <tr><td>❄️</td><td><strong data-i18n="guide.stash_title">Stash</strong> – <span data-i18n="guide.stash_desc">Manually track frozen breastmilk inventory.</span></td></tr>
-                    <tr><td>📅</td><td><strong data-i18n="guide.appts_title">Appts</strong> – <span data-i18n="guide.appts_desc">Schedule, edit and manage appointments. Past appointments are archived for reference.</span></td></tr>
+                    <tr><td>📅</td><td><strong data-i18n="guide.appts_title">Calendar</strong> – <span data-i18n="guide.appts_desc">Save and edit family plans. Past events are kept for reference.</span></td></tr>
                     <tr><td>💰</td><td><strong data-i18n="guide.savings_title">Savings</strong> – <span data-i18n="guide.savings_desc">Quick links to money‑saving offers.</span></td></tr>
                     <tr><td>📋</td><td><strong data-i18n="guide.notes_title">Private Notes</strong> – <span data-i18n="guide.notes_desc">Stored only on this device, never synced.</span></td></tr>
-                    <tr><td>📍</td><td><strong data-i18n="guide.emergency_title">Emergency</strong> – <span data-i18n="guide.emergency_desc">One‑tap search for nearby pharmacies, A&amp;E, or GPs.</span></td></tr>
                 </table></div>
+                <div class="card"><p style="margin:0;" data-i18n="guide.disclaimer">Eco Family Flow is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. Always speak to a qualified healthcare professional about any health concern.</p></div>
                 <div class="card"><h3 data-i18n="guide.privacy_why">👶 Why "Child A", "Child B" …?</h3><p data-i18n="guide.privacy_explanation">Generic labels protect your family's privacy.</p></div>
                 <div class="card"><h3 data-i18n="guide.report_title">📋 Full Child Report PDF</h3><p data-i18n="guide.report_desc">Found on the Trending page – generates a PDF covering every month of data.</p></div>
             </div>
@@ -483,18 +482,6 @@
                 <div class="card"><h3 style="margin-top:0;" data-i18n="notes.your_notes">📋 Your Notes</h3><div id="private-notes-list"></div></div>
             </div>
 
-            <!-- EMERGENCY -->
-            <div id="page-emergency" class="page">
-                <div class="card"><h3 data-i18n="emergency.title">🚨 Quick Access</h3></div>
-                <div class="card" style="background:#fef9c3;color:#1f2937;"><p style="margin:0;" data-i18n="emergency.location_note">📍 Opens Maps with results near you. Make sure location is switched on for Maps.</p></div>
-                <div>
-                    <button class="save-btn" style="background:#4a90e2;margin-bottom:8px;" onclick="window.findNearby('pharmacy')" data-i18n="emergency.pharmacy">💊 Pharmacies</button>
-                    <button class="save-btn" style="background:#e74c3c;margin-bottom:8px;" onclick="window.findNearby('A&E hospital')" data-i18n="emergency.ae">🏥 A&amp;E</button>
-                    <button class="save-btn" style="background:#2ecc71;" onclick="window.findNearby('GP surgery')" data-i18n="emergency.gp">👨‍⚕️ GP</button>
-                </div>
-                <div id="emergency-fallback"></div>
-            </div>
-
             <!-- STASH -->
             <div id="page-stash" class="page">
                 <div class="card"><h3 data-i18n="stash.title">❄️ Milk Stash</h3><div id="stash-balance" style="font-size:48px;text-align:center;">0</div><div class="btn-row"><button class="toggle-btn" onclick="window.adjustStash(1)" data-i18n="stash.add">➕ Add</button><button class="toggle-btn" onclick="window.adjustStash(-1)" data-i18n="stash.remove">➖ Remove</button></div><p style="text-align:center;opacity:0.7;" data-i18n="stash.manual">Manual updates only</p></div>
@@ -503,13 +490,13 @@
             <!-- APPOINTMENTS -->
             <div id="page-appointments" class="page">
                 <div class="card">
-                    <h3 id="appt-form-heading" data-i18n="appointments.new">📅 New Appointment</h3>
-                    <div id="appt-editing-banner">✏️ Editing appointment — make your changes and save</div>
+                    <h3 id="appt-form-heading" data-i18n="appointments.new">📅 New Event</h3>
+                    <div id="appt-editing-banner">✏️ Editing event — make your changes and save</div>
                     <div class="input-group"><input type="datetime-local" id="apptDateTime"></div>
                     <div class="input-group"><input type="text" id="apptTitle" data-i18n-placeholder="appointments.title_placeholder" placeholder="Title"></div>
                     <div class="input-group"><input type="text" id="apptLocation" data-i18n-placeholder="appointments.location_placeholder" placeholder="Location"></div>
                     <div class="input-group"><textarea id="apptNotes" data-i18n-placeholder="appointments.notes_placeholder" placeholder="Notes"></textarea></div>
-                    <button class="save-btn" id="btn-save-appointment" onclick="window.saveAppointment()" data-i18n="appointments.save">Save Appointment</button>
+                    <button class="save-btn" id="btn-save-appointment" onclick="window.saveAppointment()" data-i18n="appointments.save">Save Event</button>
                     <button id="appt-cancel-edit-btn" onclick="window.cancelEditAppointment()">✕ Cancel Edit</button>
                 </div>
                 <div class="card">
@@ -518,7 +505,7 @@
                 </div>
                 <div class="card">
                     <button class="archive-toggle" id="appt-archive-toggle" onclick="window.toggleApptArchive()">
-                        <span data-i18n="appointments.past">🗂️ Past Appointments</span>
+                        <span data-i18n="appointments.past">🗂️ Past Events</span>
                         <span class="chevron">▼</span>
                     </button>
                     <div id="appt-archive-list"></div>
@@ -606,11 +593,11 @@
         welcome: {
             cta: "🌿 Get Started",
             subtitle: "The parenting companion you didn't know you needed",
-            intro: "The early years are magical—but they're also exhausting. Between feeds, nappies, appointments and endless worries, it's easy to lose track.",
+            intro: "The early years are magical—but they're also exhausting. Between feeds, nappies, plans and endless worries, it's easy to lose track.",
             whatitdoes: "Here's what Eco Family Flow does:",
             point1title: "Track Every Feed", point1desc: "Log breastfeeding, pumping, and formula in seconds.",
             point2title: "Track Daily Routines", point2desc: "Track nappies, skin-to-skin and tummy time.",
-            point3title: "Keep a Family Timeline", point3desc: "Save moments, notes and appointments in one place.",
+            point3title: "Keep a Family Timeline", point3desc: "Save moments, notes and family plans in one place.",
             point4title: "Save Money Where It Counts", point4desc: "Compare nappy and formula prices to find the best value.",
             point5title: "Share With Your Partner", point5desc: "Sync data with your partner or other caregivers in real time.",
             signin: "🔑 Sign in with Google",
@@ -624,7 +611,7 @@
         },
         dashboard: {
             milk: "Milk", pump: "Pump", feed: "Feed", nappy: "Nappy",
-            medication: "Latest Note", next_appt: "Next Appt", none: "—"
+            medication: "Latest Note", next_appt: "Next Event", none: "—"
         },
         fridge: {
             title: "🧊 Kitchen Fridge Note",
@@ -634,8 +621,8 @@
         tabs: {
             info: "Your Guide", milk: "Milk", formula: "Formula", nappy: "Nappy",
             skin: "Skin/Tummy", meds: "Tech Notes", trending: "Trending",
-            stash: "Stash", appointments: "Appts", savings: "Savings",
-            notes: "Private Notes", emergency: "Emergency"
+            stash: "Stash", appointments: "Calendar", savings: "Savings",
+            notes: "Private Notes"
         },
         guide: {
             title: "📘 Your Guide",
@@ -646,10 +633,10 @@
             meds_title: "Tech Notes", meds_desc: "Log what you did and how much (e.g. Water 10ml), with an optional countdown timer such as 4 hours.",
             trending_title: "Trending", trending_desc: "7-day patterns, monthly charts, forecasts, and PDF report export.",
             stash_title: "Stash", stash_desc: "Manually track frozen breastmilk inventory.",
-            appts_title: "Appts", appts_desc: "Schedule, edit and manage appointments. Past appointments are archived for reference.",
+            appts_title: "Calendar", appts_desc: "Save and edit family plans. Past events are kept for reference.",
             savings_title: "Savings", savings_desc: "Quick links to money‑saving offers.",
             notes_title: "Private Notes", notes_desc: "Stored only on this device, never synced.",
-            emergency_title: "Emergency", emergency_desc: "One‑tap search for nearby pharmacies, A&E, or GPs.",
+            disclaimer: "Eco Family Flow is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. Always speak to a qualified healthcare professional about any health concern.",
             privacy_why: "👶 Why \"Child A\", \"Child B\" …?", privacy_explanation: "Generic labels protect your family's privacy.",
             report_title: "📋 Full Child Report PDF", report_desc: "Found on the Trending page – generates a PDF covering every month of data."
         },
@@ -687,16 +674,15 @@
         },
         stash: { title: "❄️ Milk Stash", add: "➕ Add", remove: "➖ Remove", manual: "Manual updates only" },
         appointments: {
-            new: "📅 New Appointment", edit: "✏️ Edit Appointment", update: "💾 Update Appointment",
-            save: "Save Appointment", title_placeholder: "Title", location_placeholder: "Location",
-            notes_placeholder: "Notes", upcoming: "📌 Upcoming", past: "🗂️ Past Appointments"
+            new: "📅 New Event", edit: "✏️ Edit Event", update: "💾 Update Event",
+            save: "Save Event", title_placeholder: "Title", location_placeholder: "Location",
+            notes_placeholder: "Notes", upcoming: "📌 Upcoming", past: "🗂️ Past Events"
         },
         savings: { title: "💰 Save Money" },
         notes: {
             new_note: "✍️ New Note", save: "💾 Save Note",
             placeholder_title: "Title", placeholder_content: "Write your note here…", your_notes: "📋 Your Notes"
         },
-        emergency: { location_note: "📍 Opens Maps with results near you. Make sure location is switched on for Maps.", not_opening: "Maps didn't open? Tap here to try again →", title: "🚨 Quick Access", pharmacy: "💊 Pharmacies", ae: "🏥 A&E", gp: "👨‍⚕️ GP" },
         account: {
             title: "👤 Account", signed_in: "Signed in as",
             guest_title: "💾 Stored on this device only",
@@ -1337,20 +1323,6 @@
         window.resetTimeInputs();
     };
 
-    window.saveHospitalNote = () => {
-        const hospital = document.getElementById('hospitalName').value.trim();
-        if (!hospital) return alert('Please enter hospital name');
-        const notes = document.getElementById('hospitalNotes').value.trim();
-        const tv    = document.getElementById('hospitalTime').value;
-        if (!tv) return alert(t('general.select_datetime') || 'Please select a date/time.');
-        document.getElementById('hospitalName').value  = '';
-        document.getElementById('hospitalNotes').value = '';
-        saveToFirestore(
-            { timestamp:new Date(tv).toISOString(), category:'HospitalNote', value:0, detail:JSON.stringify({ hospital, notes }), email:userEmail(), child:state.currentChild },
-            'btn-save-hospital', t('hospital.save') || 'Save Note'
-        );
-        window.resetTimeInputs();
-    };
 
     // ── Appointments ──────────────────────────────────────────────────────────
     window.saveAppointment = async () => {
@@ -1385,7 +1357,7 @@
 
         saveToFirestore(
             { timestamp:new Date(dt).toISOString(), category:'Appointment', value:0, detail:JSON.stringify({ title, loc, notes }), email:userEmail(), child:state.currentChild },
-            'btn-save-appointment', t('appointments.save') || 'Save Appointment'
+            'btn-save-appointment', t('appointments.save') || 'Save Event'
         );
         window.resetTimeInputs();
     };
@@ -1402,8 +1374,8 @@
         state.editingApptTimestamp = docId;
         document.getElementById('appt-editing-banner').style.display  = 'block';
         document.getElementById('appt-cancel-edit-btn').style.display = 'block';
-        document.getElementById('appt-form-heading').textContent       = t('appointments.edit') || '✏️ Edit Appointment';
-        document.getElementById('btn-save-appointment').textContent    = t('appointments.update') || '💾 Update Appointment';
+        document.getElementById('appt-form-heading').textContent       = t('appointments.edit') || '✏️ Edit Event';
+        document.getElementById('btn-save-appointment').textContent    = t('appointments.update') || '💾 Update Event';
         document.getElementById('page-appointments').scrollIntoView({ behavior:'smooth', block:'start' });
     };
 
@@ -1419,8 +1391,8 @@
     function resetApptFormUI() {
         document.getElementById('appt-editing-banner').style.display  = 'none';
         document.getElementById('appt-cancel-edit-btn').style.display = 'none';
-        document.getElementById('appt-form-heading').textContent       = t('appointments.new') || '📅 New Appointment';
-        document.getElementById('btn-save-appointment').textContent    = t('appointments.save') || 'Save Appointment';
+        document.getElementById('appt-form-heading').textContent       = t('appointments.new') || '📅 New Event';
+        document.getElementById('btn-save-appointment').textContent    = t('appointments.save') || 'Save Event';
     }
 
     window.toggleApptArchive = () => {
@@ -1775,13 +1747,13 @@
             const past     = allAppts.filter(l => new Date(l.timestamp) <  now).sort((a,b) => new Date(b.timestamp)-new Date(a.timestamp));
 
             const ae = ge('appointments-list');
-            if (ae) ae.innerHTML = upcoming.length ? upcoming.map(l => buildApptCard(l, false)).join('') : '<div style="padding:10px;opacity:0.6;">No upcoming appointments</div>';
+            if (ae) ae.innerHTML = upcoming.length ? upcoming.map(l => buildApptCard(l, false)).join('') : '<div style="padding:10px;opacity:0.6;">No upcoming events</div>';
 
             const archiveList   = ge('appt-archive-list');
             const archiveToggle = ge('appt-archive-toggle');
             if (archiveList) {
-                if (archiveToggle) archiveToggle.querySelector('span:first-child').textContent = `🗂️ Past Appointments (${past.length})`;
-                archiveList.innerHTML = past.length ? past.map(l => buildApptCard(l, true)).join('') : '<div style="padding:10px;opacity:0.6;">No past appointments yet</div>';
+                if (archiveToggle) archiveToggle.querySelector('span:first-child').textContent = `🗂️ Past Events (${past.length})`;
+                archiveList.innerHTML = past.length ? past.map(l => buildApptCard(l, true)).join('') : '<div style="padding:10px;opacity:0.6;">No past events yet</div>';
             }
 
             // Trending page
@@ -1980,7 +1952,7 @@
                 </div>
                 <canvas id="rfc${month.replace('-','')}" width="700" height="200"></canvas>
                 <canvas id="rnc${month.replace('-','')}" width="700" height="200"></canvas>
-                <h4>Appointments</h4>${map2.length ? `<ul>${map2.map(a=>{const d=parseDetail(a.detail);return`<li>${new Date(a.timestamp).toLocaleDateString()} – ${escapeHTML(d.title||'')} (${escapeHTML(d.loc||'')})</li>`;}).join('')}</ul>` : '<p>None</p>'}`;
+                <h4>Calendar</h4>${map2.length ? `<ul>${map2.map(a=>{const d=parseDetail(a.detail);return`<li>${new Date(a.timestamp).toLocaleDateString()} – ${escapeHTML(d.title||'')} (${escapeHTML(d.loc||'')})</li>`;}).join('')}</ul>` : '<p>None</p>'}`;
                 ct.appendChild(div);
 
                 const days = ed.getDate(), lbs = Array.from({length:days},(_,i)=>i+1);
@@ -2045,27 +2017,6 @@
         } catch(e) { console.error(e); showError('Could not delete account'); }
     };
 
-    // ── Emergency: open Maps with a "near me" search ─────────────────────────
-    // (findNearby used to be missing entirely, which is why the buttons did nothing.)
-    window.findNearby = (query) => {
-        const q = String(query || '').trim();
-        if (!q) return;
-        const url = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q + ' near me');
-
-        // Backup link in case the phone blocks the automatic open
-        const fb = document.getElementById('emergency-fallback');
-        if (fb) {
-            fb.innerHTML = '<div class="card" style="text-align:center;"><a href="' + escapeHTML(url) + '" target="_blank" rel="noopener noreferrer" style="color:var(--accent-dark);font-weight:bold;">'
-                         + escapeHTML(t('emergency.not_opening', "Maps didn't open? Tap here to try again →")) + '</a></div>';
-        }
-
-        // A real link click made straight from the tap is never treated as a blocked pop-up
-        const a = document.createElement('a');
-        a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer';
-        document.body.appendChild(a);
-        a.click();
-        a.remove();
-    };
 
     // ── Share ─────────────────────────────────────────────────────────────────
     window.shareApp = async () => {
