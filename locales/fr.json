@@ -9,7 +9,7 @@
     "point2title": "Suivez les routines quotidiennes",
     "point2desc": "Suivez les couches, le peau-à-peau et le temps sur le ventre.",
     "point3title": "Gardez une chronologie familiale",
-    "point3desc": "Enregistrez moments, notes et rendez-vous au même endroit.",
+    "point3desc": "Enregistrez moments, notes et projets de famille au même endroit.",
     "point4title": "Économisez là où ça compte",
     "point4desc": "Comparez les prix des couches et du lait maternisé pour trouver la meilleure offre.",
     "point5title": "Partagez avec votre partenaire",
@@ -37,76 +37,149 @@
     "join_btn": "Rejoindre la famille",
     "skip": "Ignorer pour l'instant – je le configurerai plus tard"
   },
-  "footer": { "night": "Nuit", "units": "Unités FR", "account": "Compte" },
+  "footer": {
+    "night": "Nuit",
+    "units": "Unités FR",
+    "account": "Compte"
+  },
   "tabs": {
-    "info": "Votre guide", "milk": "Lait", "formula": "Lait maternisé", "nappy": "Couche",
-    "skin": "Peau/Ventre", "meds": "Moments", "trending": "Tendances",
-    "stash": "Stock", "appointments": "Rendez-vous", "savings": "Économies",
-    "notes": "Notes privées", "emergency": "Urgence"
+    "info": "Votre guide",
+    "milk": "Lait",
+    "formula": "Lait maternisé",
+    "nappy": "Couche",
+    "skin": "Peau/Ventre",
+    "meds": "Moments",
+    "trending": "Tendances",
+    "stash": "Stock",
+    "appointments": "Agenda",
+    "savings": "Économies",
+    "notes": "Notes privées"
   },
   "dashboard": {
-    "milk": "Lait", "pump": "Tire-lait", "feed": "Tétée", "nappy": "Couche",
-    "medication": "Dernier moment", "next_appt": "Prochain RDV", "none": "—"
+    "milk": "Lait",
+    "pump": "Tire-lait",
+    "feed": "Tétée",
+    "nappy": "Couche",
+    "medication": "Dernier moment",
+    "next_appt": "Prochain événement",
+    "none": "—"
   },
-  "fridge": { "title": "🧊 Note pour le frigo", "no_note": "Pas encore de note. Appuyez sur ✏️ pour ajouter." },
+  "fridge": {
+    "title": "🧊 Note pour le frigo",
+    "no_note": "Pas encore de note. Appuyez sur ✏️ pour ajouter."
+  },
   "guide": {
     "title": "📘 Votre guide",
-    "milk_title": "Lait", "milk_desc": "Suivez les séances d'allaitement / tire-lait. Affiche un graphique offre vs demande.",
-    "formula_title": "Lait maternisé", "formula_desc": "Enregistrez les biberons (ml) avec une moyenne sur 7 jours.",
-    "nappy_title": "Couche", "nappy_desc": "Enregistrez mouillée, sale, ou les deux. Graphiques de tendances séparés.",
-    "skin_title": "Peau/Ventre", "skin_desc": "Enregistrez peau-à-peau et temps sur le ventre avec des moyennes sur 7 jours.",
-    "meds_title": "Moments", "meds_desc": "Notez les petits moments à retenir — premiers sourires, nouvelles habitudes, tout ce que vous voulez.",
-    "trending_title": "Tendances", "trending_desc": "Schémas sur 7 jours, graphiques mensuels, prévisions et export PDF.",
-    "stash_title": "Stock", "stash_desc": "Suivez manuellement l'inventaire de lait maternel congelé.",
-    "appts_title": "Rendez-vous", "appts_desc": "Planifiez, modifiez et gérez les rendez-vous. Archivage automatique.",
-    "savings_title": "Économies", "savings_desc": "Liens rapides vers les offres promotionnelles.",
-    "notes_title": "Notes privées", "notes_desc": "Stockées uniquement sur cet appareil, jamais synchronisées.",
-    "emergency_title": "Urgence", "emergency_desc": "Recherche en un clic pour les pharmacies, les urgences ou les médecins.",
+    "milk_title": "Lait",
+    "milk_desc": "Suivez les séances d'allaitement / tire-lait. Affiche un graphique offre vs demande.",
+    "formula_title": "Lait maternisé",
+    "formula_desc": "Enregistrez les biberons (ml) avec une moyenne sur 7 jours.",
+    "nappy_title": "Couche",
+    "nappy_desc": "Enregistrez mouillée, sale, ou les deux. Graphiques de tendances séparés.",
+    "skin_title": "Peau/Ventre",
+    "skin_desc": "Enregistrez peau-à-peau et temps sur le ventre avec des moyennes sur 7 jours.",
+    "meds_title": "Moments",
+    "meds_desc": "Notez les petits moments à retenir — premiers sourires, nouvelles habitudes, tout ce que vous voulez.",
+    "trending_title": "Tendances",
+    "trending_desc": "Schémas sur 7 jours, graphiques mensuels, prévisions et export PDF.",
+    "stash_title": "Stock",
+    "stash_desc": "Suivez manuellement l'inventaire de lait maternel congelé.",
+    "appts_title": "Agenda",
+    "appts_desc": "Enregistrez et modifiez vos projets de famille. Les événements passés sont conservés.",
+    "savings_title": "Économies",
+    "savings_desc": "Liens rapides vers les offres promotionnelles.",
+    "notes_title": "Notes privées",
+    "notes_desc": "Stockées uniquement sur cet appareil, jamais synchronisées.",
     "privacy_why": "👶 Pourquoi \"Enfant A\", \"Enfant B\" … ?",
     "privacy_explanation": "Des étiquettes génériques protègent la vie privée de votre famille.",
     "report_title": "📋 Rapport complet PDF",
-    "report_desc": "Disponible sur la page Tendances – génère un PDF couvrant tous les mois."
+    "report_desc": "Disponible sur la page Tendances – génère un PDF couvrant tous les mois.",
+    "disclaimer": "Eco Family Flow n’est pas un dispositif médical et ne permet pas de diagnostiquer, traiter, guérir ni prévenir une maladie. Consultez toujours un professionnel de santé qualifié pour toute question de santé."
   },
   "milk": {
     "supply_title": "📊 État de l'approvisionnement (tendance 7 jours)",
-    "pump": "Tirer", "feed": "Téter", "left": "Gauche", "right": "Droite", "both": "Les deux",
-    "amt_placeholder": "Quantité (ml)", "save": "Enregistrer le lait",
-    "pumped_label": "Tiré", "feed_label": "Tétée", "avg_label": "Moy. 7 jours"
+    "pump": "Tirer",
+    "feed": "Téter",
+    "left": "Gauche",
+    "right": "Droite",
+    "both": "Les deux",
+    "amt_placeholder": "Quantité (ml)",
+    "save": "Enregistrer le lait",
+    "pumped_label": "Tiré",
+    "feed_label": "Tétée",
+    "avg_label": "Moy. 7 jours"
   },
-  "formula": { "amt_placeholder": "Quantité (ml)", "save": "Enregistrer le lait maternisé" },
-  "nappy": { "wee": "💧 Pipi", "poo": "💩 Caca", "both": "♻️ Les deux", "save": "Enregistrer la couche" },
-  "skin": { "skin_title": "🤱 Peau-à-peau", "tummy_title": "👶 Temps sur le ventre", "save_skin": "Enregistrer peau-à-peau", "save_tummy": "Enregistrer temps sur le ventre" },
+  "formula": {
+    "amt_placeholder": "Quantité (ml)",
+    "save": "Enregistrer le lait maternisé"
+  },
+  "nappy": {
+    "wee": "💧 Pipi",
+    "poo": "💩 Caca",
+    "both": "♻️ Les deux",
+    "save": "Enregistrer la couche"
+  },
+  "skin": {
+    "skin_title": "🤱 Peau-à-peau",
+    "tummy_title": "👶 Temps sur le ventre",
+    "save_skin": "Enregistrer peau-à-peau",
+    "save_tummy": "Enregistrer temps sur le ventre"
+  },
   "meds": {
-    "name": "Que s'est-il passé ? (ex. premier sourire)", "save": "Enregistrer le moment", "recent_history": "Moments récents"
+    "name": "Que s'est-il passé ? (ex. premier sourire)",
+    "save": "Enregistrer le moment",
+    "recent_history": "Moments récents"
   },
   "trending": {
     "title": "📈 Données de tendances",
     "combined_feeding": "🍽️ Alimentation combinée (7 derniers jours)",
     "nappies": "🧻 Couches (7 derniers jours)",
     "skin_tummy": "💖 Peau-à-peau et temps sur le ventre (14 derniers jours)",
-    "recent_feed_log": "📋 Journal d'alimentation récent", "recent_nappy_log": "📋 Journal de couches récent",
-    "monthly_milk": "🥛 Lait mensuel", "monthly_formula": "🍼 Lait maternisé mensuel",
+    "recent_feed_log": "📋 Journal d'alimentation récent",
+    "recent_nappy_log": "📋 Journal de couches récent",
+    "monthly_milk": "🥛 Lait mensuel",
+    "monthly_formula": "🍼 Lait maternisé mensuel",
     "monthly_nappies": "🧻 Couches mensuelles",
-    "download_csv": "📥 Télécharger toutes les données (CSV)", "download_pdf": "📋 Rapport complet (PDF)"
+    "download_csv": "📥 Télécharger toutes les données (CSV)",
+    "download_pdf": "📋 Rapport complet (PDF)"
   },
-  "stash": { "title": "❄️ Stock de lait", "add": "➕ Ajouter", "remove": "➖ Retirer", "manual": "Mises à jour manuelles uniquement" },
+  "stash": {
+    "title": "❄️ Stock de lait",
+    "add": "➕ Ajouter",
+    "remove": "➖ Retirer",
+    "manual": "Mises à jour manuelles uniquement"
+  },
   "appointments": {
-    "new": "📅 Nouveau rendez-vous", "edit": "✏️ Modifier", "update": "💾 Mettre à jour",
-    "save": "Enregistrer", "title_placeholder": "Titre", "location_placeholder": "Lieu",
-    "notes_placeholder": "Notes", "upcoming": "📌 À venir", "past": "🗂️ Rendez-vous passés"
+    "new": "📅 Nouvel événement",
+    "edit": "✏️ Modifier",
+    "update": "💾 Mettre à jour",
+    "save": "Enregistrer l’événement",
+    "title_placeholder": "Titre",
+    "location_placeholder": "Lieu",
+    "notes_placeholder": "Notes",
+    "upcoming": "📌 À venir",
+    "past": "🗂️ Événements passés"
   },
-  "savings": { "title": "💰 Économisez de l'argent" },
+  "savings": {
+    "title": "💰 Économisez de l'argent"
+  },
   "notes": {
-    "new_note": "✍️ Nouvelle note", "save": "💾 Enregistrer", "placeholder_title": "Titre",
-    "placeholder_content": "Écrivez votre note ici…", "your_notes": "📋 Vos notes"
+    "new_note": "✍️ Nouvelle note",
+    "save": "💾 Enregistrer",
+    "placeholder_title": "Titre",
+    "placeholder_content": "Écrivez votre note ici…",
+    "your_notes": "📋 Vos notes"
   },
-  "emergency": { "title": "🚨 Accès rapide", "pharmacy": "💊 Pharmacies", "ae": "🏥 Urgences", "gp": "👨‍⚕️ Médecin",
-    "location_note": "📍 Ouvre Maps avec des résultats près de chez vous. Vérifiez que la localisation est activée pour Maps.",
-    "not_opening": "Maps ne s'est pas ouvert ? Appuyez ici pour réessayer →" },
   "account": {
-    "title": "👤 Compte", "signed_in": "Connecté en tant que", "family_name": "Nom de la famille",
-    "family_id": "ID Famille", "invite_code": "Code d'invitation", "members": "Membres",
-    "join_family": "🔗 Rejoindre une famille", "copy_code": "📋 Copier le code", "privacy": "🔒 Politique de confidentialité",
+    "title": "👤 Compte",
+    "signed_in": "Connecté en tant que",
+    "family_name": "Nom de la famille",
+    "family_id": "ID Famille",
+    "invite_code": "Code d'invitation",
+    "members": "Membres",
+    "join_family": "🔗 Rejoindre une famille",
+    "copy_code": "📋 Copier le code",
+    "privacy": "🔒 Politique de confidentialité",
     "delete_title": "🗑️ Supprimer le compte et les données",
     "delete_desc": "Cela supprime définitivement vos journaux, votre solde de réserve et votre appartenance à la famille de nos serveurs. Cette action est irréversible.",
     "delete_btn": "Supprimer le compte et les données",
@@ -132,17 +205,33 @@
     "done": "Copié dans votre compte ✓"
   },
   "general": {
-    "share": "Partager", "recent_history": "Historique récent", "start": "Début", "end": "Fin",
-    "no_data": "Aucune entrée", "delete_confirm": "Supprimer cette entrée ?",
-    "no_notes": "Pas encore de notes privées. Créez-en une ci-dessus ✍️", "empty_note": "(vide)",
+    "share": "Partager",
+    "recent_history": "Historique récent",
+    "start": "Début",
+    "end": "Fin",
+    "no_data": "Aucune entrée",
+    "delete_confirm": "Supprimer cette entrée ?",
+    "no_notes": "Pas encore de notes privées. Créez-en une ci-dessus ✍️",
+    "empty_note": "(vide)",
     "enter_valid_amount": "Veuillez entrer un montant valide",
     "select_datetime": "Veuillez sélectionner une date/heure.",
-    "saved": "Enregistré ! ✓", "saving": "Enregistrement…",
-    "product_loading": "Chargement des produits…", "product_error": "Erreur de chargement.",
-    "child_a": "Enfant A", "child_b": "Enfant B", "child_c": "Enfant C", "child_d": "Enfant D", "child_e": "Enfant E",
+    "saved": "Enregistré ! ✓",
+    "saving": "Enregistrement…",
+    "product_loading": "Chargement des produits…",
+    "product_error": "Erreur de chargement.",
+    "child_a": "Enfant A",
+    "child_b": "Enfant B",
+    "child_c": "Enfant C",
+    "child_d": "Enfant D",
+    "child_e": "Enfant E",
     "saved_device": "Enregistré sur cet appareil ✓",
     "signin_unavailable": "La connexion est indisponible pour le moment. Vérifiez votre connexion Internet, ou choisissez Passer la connexion pour utiliser l'application sur cet appareil uniquement.",
     "storage_blocked": "Ce navigateur bloque le stockage sur l'appareil ; l'application ne peut donc pas être utilisée sans connexion."
   },
-  "supply": { "surplus": "Surplus", "balanced": "Équilibré", "deficit": "Légère déficience", "critical": "Déficience critique" }
+  "supply": {
+    "surplus": "Surplus",
+    "balanced": "Équilibré",
+    "deficit": "Légère déficience",
+    "critical": "Déficience critique"
+  }
 }
